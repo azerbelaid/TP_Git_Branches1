@@ -1,4 +1,5 @@
 "Version initiale de l'application." 
 "Ajout de la fonctionnalite 1." 
 "Ajout de la fonctionnalite 1." 
-"Ligne modifi�e par A." 
+"Ligne modifi‚e par B." 
+"Ligne modifi‚e par A." 
